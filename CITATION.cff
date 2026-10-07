@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "INDoS WG3 Training School 2026: BIDS Manager hands-on (slides)"
+abstract: >-
+  Slides of the BIDS Manager hands-on session, presented by Moustafa Almanla
+  at the Training School of Working Group 3 of the INDoS COST Action
+  (CA24161), Madrid, 30 September to 2 October 2026. BIDS Manager is a
+  schema-driven BIDS converter, curator and editor for MRI, PET, EEG and MEG,
+  developed at the Applied Neurocognitive Psychology Lab of the University of
+  Oldenburg.
+type: dataset
+authors:
+  - family-names: "López Vilaret"
+    given-names: "Karel Mauricio"
+    affiliation: "Carl von Ossietzky Universität Oldenburg, Oldenburg, Germany"
+  - family-names: "Almanla"
+    given-names: "Moustafa"
+    affiliation: "TODO: affiliation, city, country"
+license: CC-BY-4.0
+repository-code: "https://github.com/indos-costaction/wg3-ts2026-almanla"
+url: "https://www.indos-costaction.eu/wg3-ts2026-almanla/"
+references:
+  - type: software
+    title: "BIDS Manager"
+    authors:
+      - family-names: "López Vilaret"
+        given-names: "Karel Mauricio"
+      - family-names: "Rieger"
+        given-names: "Jochem"
+    repository-code: "https://github.com/ANCPLabOldenburg/BIDS-Manager"
+    url: "https://ancplaboldenburg.github.io/bids_manager_documentation/"
+    license: MIT
+keywords:
+  - neuroimaging
+  - BIDS
+  - data curation
+  - MRI
+  - PET
+  - EEG
+  - MEG
+  - training materials
+  - COST Action CA24161

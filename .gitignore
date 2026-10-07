@@ -1,0 +1,5 @@
+.DS_Store
+*.swp
+
+# Written by the Pages workflow at deploy time
+release.json

@@ -1,0 +1,47 @@
+{
+  "upload_type": "lesson",
+  "title": "INDoS WG3 Training School 2026: BIDS Manager hands-on (slides)",
+  "description": "<p>Slides of the BIDS Manager hands-on session, presented by Moustafa Almanla at the Training School of Working Group 3 of the INDoS COST Action (CA24161), Madrid, 30 September to 2 October 2026.</p><p>BIDS Manager is a schema-driven BIDS converter, curator and editor for MRI, PET, EEG and MEG, developed at the Applied Neurocognitive Psychology Lab of the University of Oldenburg. The software is at <a href=\"https://github.com/ANCPLabOldenburg/BIDS-Manager\">github.com/ANCPLabOldenburg/BIDS-Manager</a> and its documentation at <a href=\"https://ancplaboldenburg.github.io/bids_manager_documentation/\">ancplaboldenburg.github.io/bids_manager_documentation</a>.</p>",
+  "creators": [
+    {
+      "name": "López Vilaret, Karel Mauricio",
+      "affiliation": "Carl von Ossietzky Universität Oldenburg, Oldenburg, Germany"
+    },
+    {
+      "name": "Almanla, Moustafa",
+      "affiliation": "TODO: affiliation, city, country"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "neuroimaging",
+    "BIDS",
+    "data curation",
+    "MRI",
+    "PET",
+    "EEG",
+    "MEG",
+    "training materials",
+    "INDoS",
+    "COST Action CA24161"
+  ],
+  "notes": "This publication is based upon work from COST Action CA24161 (INDoS), supported by COST (European Cooperation in Science and Technology).",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/indos-costaction/wg3-ts2026-almanla",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/ANCPLabOldenburg/BIDS-Manager",
+      "relation": "documents",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://www.indos-costaction.eu/wg3-ts2026",
+      "relation": "isPartOf",
+      "resource_type": "event"
+    }
+  ]
+}
