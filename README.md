@@ -5,7 +5,7 @@ Slides of the **BIDS Manager hands-on** (Block 1, Wednesday 30 September 2026,
 **[INDoS WG3 Training School](https://www.indos-costaction.eu/training)**,
 Madrid, 30 September to 2 October 2026, run by Working Group 3 (Automated
 Preprocessing Pipelines) of COST Action CA24161, INDoS. The slides are by
-Karel Mauricio López Vilaret and Moustafa Almanla.
+Karel Mauricio López Vilaret.
 
 **Slides: [`slides/2026-09-30_BIDS-Manager_hands-on.pdf`](slides/2026-09-30_BIDS-Manager_hands-on.pdf)**,
 also at <https://www.indos-costaction.eu/wg3-ts2026-almanla/> once released.
