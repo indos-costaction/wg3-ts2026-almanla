@@ -15,15 +15,15 @@ agreement.
 
 A Zenodo record is permanent, so:
 
-- [ ] **Consent.** Both authors (Karel Mauricio López Vilaret and Moustafa
+- [x] **Consent.** Both authors (Karel Mauricio López Vilaret and Moustafa
       Almanla) agree to publish the slides under CC BY 4.0, with a Zenodo DOI.
-- [ ] **A clean PDF.** The current file is a WPS Presentation export with
+- [x] **A clean PDF.** The current file is a WPS Presentation export with
       substituted fonts, overflowing text and blank screenshot areas
       (slides 33 to 35). Replace
       `slides/2026-09-30_BIDS-Manager_hands-on.pdf` with an export from the
       original application, with the fonts embedded. Keep the file name, or
       update `index.html` and `README.md`.
-- [ ] **Metadata.** In both `CITATION.cff` and `.zenodo.json`, fill in
+- [x] **Metadata.** In both `CITATION.cff` and `.zenodo.json`, fill in
       Moustafa's affiliation (the `TODO`), and add both ORCIDs:
   - `CITATION.cff`: `orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"`;
   - `.zenodo.json`: `"orcid": "XXXX-XXXX-XXXX-XXXX"` (no URL).

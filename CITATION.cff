@@ -13,9 +13,7 @@ authors:
   - family-names: "López Vilaret"
     given-names: "Karel Mauricio"
     affiliation: "Carl von Ossietzky Universität Oldenburg, Oldenburg, Germany"
-  - family-names: "Almanla"
-    given-names: "Moustafa"
-    affiliation: "TODO: affiliation, city, country"
+    orcid: "https://orcid.org/0009-0007-0504-5258"
 license: CC-BY-4.0
 repository-code: "https://github.com/indos-costaction/wg3-ts2026-almanla"
 url: "https://www.indos-costaction.eu/wg3-ts2026-almanla/"

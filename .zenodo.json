@@ -5,11 +5,16 @@
   "creators": [
     {
       "name": "López Vilaret, Karel Mauricio",
-      "affiliation": "Carl von Ossietzky Universität Oldenburg, Oldenburg, Germany"
-    },
+      "affiliation": "Carl von Ossietzky Universität Oldenburg, Oldenburg, Germany",
+      "orcid": "0009-0007-0504-5258"
+    }
+  ],
+  "contributors": [
     {
       "name": "Almanla, Moustafa",
-      "affiliation": "TODO: affiliation, city, country"
+      "affiliation": "Carl von Ossietzky Universität Oldenburg, Oldenburg, Germany",
+      "orcid": "0000-0001-9753-0849",
+      "type": "Other"
     }
   ],
   "license": "cc-by-4.0",
